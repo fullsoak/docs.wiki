@@ -56,8 +56,8 @@ Hydration: thêm tính tương tác cho nội dung HTTP thuần túy. Khái ni�
 
 Các môi trường mà chúng ta có thể gọi trực tiếp một tệp TypeScript (`.ts`) mà không cần chuyển đổi nó thành JavaScript thuần túy trước đó. Tại thời điểm viết tài liệu này, các giải pháp cây đa cây đề trên thị trường là:
 
-- Deno
-- Bun
-- Node.js (các phiên bản sau này và/hoặc với `tsx.is`)
+- [Deno](https://deno.com/)
+- [Bun](https://bun.sh/)
+- [Node.js](https://nodejs.org/en/learn/typescript/run-natively) (các phiên bản sau này và/hoặc với [tsx](https://tsx.is/))
 
-Framework FullSoak nhắm đến mục tiêu hỗ trợ tất cả các môi trường chạy chủ đạo: Deno, Node.js, Bun và Cloudflare Workers (hiện trong giai đoạn thử nghiệm). Cam kết "không cấu hình build (nobuild)" là dành cho môi trường Deno, tuy nhiên sẽ được đảm bảo trên cơ sở "cố gắng hết sức có thể" cho các môi trường khác.
+Framework FullSoak nhắm đến mục tiêu hỗ trợ tất cả các môi trường chạy chủ đạo: [Deno](https://github.com/fullsoak/deno-examples), [Node.js](https://github.com/fullsoak/nodejs-examples), [Bun](https://github.com/fullsoak/bun-examples) và [Cloudflare Workers](https://github.com/fullsoak/cloudflare-workers-examples) (hiện trong giai đoạn thử nghiệm). Lý tưởng "**không cấu hình build**" (nobuild) là dành cho môi trường Deno, tuy nhiên sẽ được đảm bảo trên cơ sở "cố gắng hết sức có thể" cho các môi trường khác.
