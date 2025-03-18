@@ -1,6 +1,6 @@
 # Cấu trúc dự án tối thiểu
 
-Framework FullSoak hỗ trợ Deno, Bun, Node.js và Cloudflare Workers. Dưới đây là cấu trúc thư mục tối giản cho Deno:
+Framework FullSoak hỗ trợ [Deno](https://github.com/fullsoak/deno-examples), [Bun](https://github.com/fullsoak/bun-examples), [Node.js](https://github.com/fullsoak/nodejs-examples) và [Cloudflare Workers](https://github.com/fullsoak/cloudflare-workers-examples). Dưới đây là cấu trúc thư mục tối giản cho Deno:
 
 ```
 fullsoak-example
