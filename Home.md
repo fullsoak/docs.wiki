@@ -4,7 +4,7 @@ An English version of this entire wiki is available at the following URL: https:
 
 # VN
 
-- Chào bạn, nếu bạn đang chuẩn bị bắt đầu với framework FullSoak, hãy vào xem trang [Khái Niệm và Ví Dụ](https://github.com/fullsoak/fullsoak/wiki/Concepts-&-Example-Deployment) nhé
+- Chào bạn, nếu bạn đang chuẩn bị bắt đầu với framework FullSoak, hãy vào xem trang [Khái Niệm và Ví Dụ](https://github.com/fullsoak/docs/wiki/Kh%C3%A1i-Ni%E1%BB%87m-v%C3%A0-V%C3%AD-D%E1%BB%A5) nhé
 - Framework này được đăng ký tại "sàn" JSR: [jsr.io/@fullsoak/fullsoak](https://jsr.io/@fullsoak/fullsoak) (nhưng cũng được "thông gia" sang các sàn khác như `npm`, v.v...)
 - "Cơm thêm": bàn về framework FullSoak trên diễn đàn HackerNews (chỉ có tiếng Anh): https://news.ycombinator.com/item?id=43029089
 
